@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>sayCurrentKeyboardLanguage 20260506.0.0</title>
+</head>
+<body>
+<h1>sayCurrentKeyboardLanguage</h1>
+<ul>
+<li>Author(s): Abdel, Noelia.</li>
+</ul>
+<h1>Presentation</h1>
+<p>This addon was created following a request from a member on the nvda-addons mailing list.</p>
+<p>It provides a script without gesture, which allows to retrieve and give the language of the current keyboard.</p>
+<p>If pressed twice, gives the default language of the system.</p>
+<p>At the first version of this module, it had been proposed as simple globalPlugin to paste in the configuration directory of NVDA, it was then transformed into addon.</p>
+<h2>Notes</h2>
+<p>To set a gesture to the script giving the keyboard language, follow these steps:</p>
+<ul>
+<li>Open the NVDA's menu, with "NVDA + N";</li>
+<li>Go to NVDA's preferences menu;</li>
+<li>Then go to the submenu "Input gestures".</li>
+<li>Then select the category "Input", and open it with right arrow.</li>
+<li>Go to the item labeled "Gives the language of the keyboard in use, if pressed twice, give the default language of the system";</li>
+<li>Once done, press Alt + A to add a gesture, and type "NVDA + F4" or another gesture of your choice;</li>
+<li>This done, press the up arrow once, you hear "your chosen gesture, all layout";</li>
+<li>Validate on enter, then tab to OK then enter;</li>
+<li>Your chosen gesture should then call the script giving keyboard language.</li>
+</ul>
+<h2>Compatibility</h2>
+<ul>
+<li>This add-on is compatible with the versions of NVDA ranging from 2019.3 and beyond.</li>
+</ul>
+<h2>Changes for 20240326.0.0</h2>
+<ul>
+<li>Updated compatibility for nvda-2024.1;</li>
+<li>Deleted download link from readme, the download link for future updates will now only be available from the add-on store.</li>
+</ul>
+<h2>Changes for 20231229.0.0</h2>
+<ul>
+<li>Added a backward compatible implementation to support speak on demand mode, which will soon be available with nvda-2024.1.</li>
+</ul>
+<h2>Changes for 20230729.0.0</h2>
+<ul>
+<li>Applied the flake8 and mypy rules to the code;</li>
+<li>Changed the minimum supported NVDA version to 2019.3 to support annotations introduced in Python 3.</li>
+<li>Removed the "NVDA + F4" gesture calling the script giving the keyboard language., to allow users to choose their preferred gesture.</li>
+</ul>
+<h2>Changes for 20230607.0.0</h2>
+<ul>
+<li>Added the following workflows:</li>
+<li>auto-update-translations - to automatically update translations from NVDA's translation system.</li>
+<li>release-on-tag..yaml: to build and publish the addon as soon as a new tag is pushed;</li>
+<li>manual-release.yaml: to build and release new versions of the add-on manually.</li>
+<li>Updated translations.</li>
+</ul>
+<h2>Changes for version 20230426.0.0 and beyond</h2>
+<ul>
+<li>• Changed version number, minimum NVDA version and download link according to store conventions/requirements.</li>
+</ul>
+<h2>Changes for version 19.02</h2>
+<ul>
+<li>Changed version numbering using YY.MM (The year in 2 digits, followed by a dot, followed by the month in 2 digits);</li>
+<li>Added compatibility with the new versioning format of add-on, appeared since nvda 2019.1.</li>
+</ul>
+<h2>Changes for version 1.1</h2>
+<ul>
+<li>The addon has been renamed from getCurKeyboardLanguage to sayCurrentKeyboardLanguage;</li>
+<li>Added the GPL license to the addon;</li>
+<li>Added the script getCurKeyboardLanguage to the "System status" category;</li>
+<li>Fixed some errors in the code.</li>
+</ul>
+<h2>Changes for version 1.0</h2>
+<ul>
+<li>Initial version.</li>
+</ul>
+</body>
+</html>

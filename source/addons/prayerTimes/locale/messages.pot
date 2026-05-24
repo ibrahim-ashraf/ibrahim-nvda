@@ -1,0 +1,87 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR ORGANIZATION
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: 2024-03-02 13:48+0200\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=cp1252\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Generated-By: pygettext.py 1.5\n"
+
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:252
+msgid "Asr"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:252
+msgid "Dhuhr"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:252
+msgid "Fajr"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:252
+msgid "Isha"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:252
+msgid "Maghrib"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:271
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:274
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:309
+msgid " at"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:278
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:311
+msgid "error"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:280
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:301
+msgid "prayer times"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:283
+msgid "select country"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:285
+msgid "type your city"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:304
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:315
+msgid "loading"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:312
+msgid "say prayer times"
+msgstr ""
+
+#:
+#: C:\Users\Mesteranas1\AppData\Roaming\nvda\addons\prayerTimes\globalPlugins\prayerTimes\__init__.py:317
+msgid "say next prayer time"
+msgstr ""
+

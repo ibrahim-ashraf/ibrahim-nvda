@@ -1,0 +1,29 @@
+# Build outputs
+build/
+releases/
+
+# Logs
+*.log
+
+# Temp
+*.tmp
+*.bak
+
+# Python cache
+__pycache__/
+*.pyc
+
+# NVDA runtime
+updates/
+addonStore/
+
+# Sensitive files
+bm_token.txt
+bm_chat_id.txt
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+local-assets/
+external-assets/

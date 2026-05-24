@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>sayCurrentKeyboardLanguage 20260506.0.0</title>
+</head>
+<body>
+<h1>Dizer o Idioma Atual do Teclado (sayCurrentKeyboardLanguage)</h1>
+<ul>
+<li>Autores(es): Abdel, Noelia.</li>
+</ul>
+<h1>Apresentação</h1>
+<p>Este complemento foi criado após uma solicitação de um membro da lista de
+discussão nvda-addons.</p>
+<p>Ele fornece um script sem gestos, que permite recuperar e fornecer o idioma
+do teclado atual.</p>
+<p>Se pressionado duas vezes, fornece o idioma padrão do sistema.</p>
+<p>Na primeira versão deste módulo, foi proposto como simples plug-in global
+(globalPlugin) para colar no diretório de configuração do NVDA, depois foi
+transformado em complemento (add-on).</p>
+<h2>Notas</h2>
+<p>Para definir um gesto para o script que fornece o idioma do teclado, siga
+estas etapas:</p>
+<ul>
+<li>Abra o menu do NVDA com “NVDA + N”;</li>
+<li>Acesse o menu de preferências do NVDA;</li>
+<li>Em seguida, vá para o submenu “Gestos de entrada".</li>
+<li>Em seguida, selecione a categoria “Entrada" e abra-a com a seta para a
+  direita.</li>
+<li>Vá para o item denominado “Fornece o idioma do teclado em uso, se
+  pressionado duas vezes, fornece o idioma padrão do sistema”;</li>
+<li>Depois disso, pressione Alt + A para adicionar um gesto e digite “NVDA +
+  F4” ou outro gesto de sua escolha;</li>
+<li>Feito isso, pressione a seta para cima uma vez e você ouvirá “seu gesto
+  escolhido, todo o layout”;</li>
+<li>Valide ao inserir, depois pressione a guia para OK e, em seguida, insira;</li>
+<li>O gesto escolhido deve chamar o script que fornece o idioma do teclado.</li>
+</ul>
+<h2>Compatibilidade</h2>
+<ul>
+<li>Esse complemento é compatível com as versões do NVDA a partir da versão
+  2019.3.</li>
+</ul>
+<h2>Mudanças na versão 20240326.0.0</h2>
+<ul>
+<li>Compatibilidade atualizada para nvda-2024.1;</li>
+<li>Link de download excluído do readme, agora  as futuras atualizações só
+  estará disponível na loja de complementos.</li>
+</ul>
+<h2>Mudanças na versão 20231229.0.0</h2>
+<ul>
+<li>Adicionada uma implementação compatível com versões anteriores para
+  oferecer suporte ao modo falar sob demanda, que em breve estará disponível
+  com o nvda-2024.1.</li>
+</ul>
+<h2>Mudanças na versão 20230729.0.0</h2>
+<ul>
+<li>Aplicou as regras flake8 e mypy ao código;</li>
+<li>Alterada a versão mínima suportada do NVDA para 2019.3 para suportar
+  anotações introduzidas no Python 3.</li>
+<li>Removido o gesto “NVDA + F4” que chama o script que fornece o idioma do
+  teclado, para permitir que os usuários escolham o gesto de sua
+  preferência.</li>
+</ul>
+<h2>Mudanças na versão 20230426.0.0 e além##</h2>
+<ul>
+<li>Added the following workflows:</li>
+<li>auto-update-translations - to automatically update translations from NVDA's translation system.</li>
+<li>release-on-tag..yaml: to build and publish the addon as soon as a new tag is pushed;</li>
+<li>manual-release.yaml: to build and release new versions of the add-on manually.</li>
+<li>Updated translations.</li>
+</ul>
+<h2>Mudanças na versão 19.02</h2>
+<ul>
+<li>O número da versão, a versão mínima do NVDA e o link de download foram
+  alterados de acordo com as convenções/requisitos da loja.</li>
+</ul>
+<h2>Mudanças na versão 1.1</h2>
+<ul>
+<li>Numeração de versão alterada usando AA.MM (o ano em 2 dígitos, seguido de
+  um ponto, seguido do mês em 2 dígitos);</li>
+<li>Adicionado compatibilidade com o novo formato de versão do complemento,
+  surgido desde o nvda 2019.1.</li>
+</ul>
+<h2>Mudanças na versão 1.0</h2>
+<ul>
+<li>O complemento foi renomeado de ObtenhaIdioma Atual do Teclado para
+  (DizerIdioma Atual do Teclado);</li>
+<li>Adicionada a licença GPL ao complemento;</li>
+<li>Adicionado o script getCurKeyboardLanguage à categoria "Status do
+  sistema";</li>
+<li>Corrigido alguns erros no código.</li>
+</ul>
+<h2>Changes for version 1.0</h2>
+<ul>
+<li>Versão inicial.</li>
+</ul>
+</body>
+</html>

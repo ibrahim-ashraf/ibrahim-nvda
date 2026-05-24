@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="bg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="stylesheet" type="text/css" href="../style.css" media="screen">
+<title>sayCurrentKeyboardLanguage 20260506.0.0</title>
+</head>
+<body>
+<h1>Изговаряне на текущия език на клавиатурата (sayCurrentKeyboardLanguage)</h1>
+<ul>
+<li>Author(s): Abdel, Noelia.</li>
+</ul>
+<h1>Представяне</h1>
+<p>Тази добавка е създадена по желание на член на пощенския списък за добавки
+за NVDA.</p>
+<p>Тя предоставя скрипт без жест, който позволява да се извлича и докладва
+текущият език на клавиатурата.</p>
+<p>Ако бъде натисната двукратно, извежда езика по подразбиране на системата.</p>
+<p>Първата версия на този модул беше предложен като глобален плъгин, който да
+бъде поставян в конфигурационната директория на NVDA, След това беше
+преобразуван в добавка.</p>
+<h2>Забележки</h2>
+<p>За да зададете жест към скрипта, докладващ езика на клавиатурата, изпълнете
+следните стъпки:</p>
+<ul>
+<li>Отворете менюто на NVDA с NVDA+N;</li>
+<li>Отидете в менюто "Настройки" на NVDA;</li>
+<li>След това отидете на елемента "Жестове на въвеждане" и го задействайте.</li>
+<li>След това изберете категорията "Въвеждане" и я разгънете със стрелка
+  надясно.</li>
+<li>Go to the item labeled "Gives the language of the keyboard in use, if pressed twice, give the default language of the system";</li>
+<li>След като сте готови, натиснете Alt+Д, за да добавите жест, и натиснете
+  клавишна команда по ваш избор (напр. NVDA+F4);</li>
+<li>След това, натиснете веднъж стрелка нагоре, ще чуете "избраният от вас
+  жест, всички клавиатурни подредби";</li>
+<li>Потвърдете с ENTER, след това отидете с TAB до OK, след което натиснете
+  ENTER;</li>
+<li>След това избраният от вас жест трябва да извика скрипта, който докладва
+  езика на клавиатурата.</li>
+</ul>
+<h2>Съвместимост</h2>
+<ul>
+<li>Тази добавка е съвместима с версиите на NVDA в диапазона от 2019.3 и
+  по-нови.</li>
+</ul>
+<h2>Changes for 20240326.0.0</h2>
+<ul>
+<li>Updated compatibility for nvda-2024.1.;</li>
+<li>Deleted download link from readme, the download link for future updates
+  will now only be available from the add-on store.</li>
+</ul>
+<h2>Changes for 20231229.0.0</h2>
+<ul>
+<li>Added a backward compatible implementation to support speak on demand
+  mode, which will soon be available with nvda-2024.1.</li>
+</ul>
+<h2>Промени във версия 20230729.0.0</h2>
+<ul>
+<li>Приложени са правилата flake8 и mypy към кода;</li>
+<li>Променена е минималната поддържана версия на NVDA на 2019.3, за да се
+  поддържат анотации, въведени в Python 3.</li>
+<li>Премахнат е жестът NVDA+F4, извикващ скрипта, докладващ езика на
+  клавиатурата, за да позволи на потребителите да изберат предпочитания от
+  тях жест.</li>
+</ul>
+<h2>Промени във версия 20230426.0.0 and beyond##</h2>
+<ul>
+<li>Променени са номера на версията, минималната версия на NVDA и връзката за
+  изтегляне според конвенциите/изискванията на магазина.</li>
+<li>auto-update-translations - to automatically update translations from NVDA's translation system.</li>
+<li>release-on-tag..yaml: to build and publish the addon as soon as a new tag is pushed;</li>
+<li>manual-release.yaml: to build and release new versions of the add-on manually.</li>
+<li>Updated translations.</li>
+</ul>
+<h2>Промени във версия 19.02</h2>
+<ul>
+<li>Променено е номерирането на версията – сега тя се формира във формата
+  ГГ.ММ (годината в 2 цифри, последвана от точка, последвана от номера на
+  месеца с 2 цифри).</li>
+</ul>
+<h2>Промени във версия 1.1</h2>
+<ul>
+<li>Добавката беше преименувана от "Получаване на текущия език на
+  клавиатурата" на "Изговаряне на текущия език на клавиатурата".</li>
+<li>Добавен е GPL лиценза към добавката;</li>
+</ul>
+<h2>Промени във версия 1.0</h2>
+<ul>
+<li>Първо издание.</li>
+<li>Added the GPL license to the addon;</li>
+<li>Added the script getCurKeyboardLanguage to the "System status" category;</li>
+<li>Fixed some errors in the code.</li>
+</ul>
+<h2>Changes for version 1.0</h2>
+<ul>
+<li>Initial version.</li>
+</ul>
+</body>
+</html>
