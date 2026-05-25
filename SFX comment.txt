@@ -1,0 +1,11 @@
+;The comment below contains SFX script commands
+
+Path=%temp%\IbrahimNVDA
+Setup=nvda.exe
+TempMode="Do you want to extract and run Ibrahim NVDA?","Confirmation"
+Overwrite=1
+Title=Ibrahim NVDA
+Text
+{
+Please wait while the files are being extracted.
+}

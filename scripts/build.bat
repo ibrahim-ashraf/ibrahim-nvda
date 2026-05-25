@@ -20,6 +20,8 @@ set SOURCE_PORTABLE=%ROOT%\source\portable
 set SOURCE_CONFIG=%ROOT%\source\config
 set SOURCE_ADDONS=%ROOT%\source\addons
 
+set LOCAL_ASSETS=%ROOT%\local-assets
+
 set BUILD=%ROOT%\build
 set BUILD_CONFIG=%BUILD%\userConfig
 
@@ -29,7 +31,17 @@ REM ========================================
 REM VERSION
 REM ========================================
 
-set VERSION=1.0.0
+for /f "tokens=2 delims=:," %%A in (
+  'findstr /i "\"version\"" "%ROOT%\version.json"'
+) do (
+  set VERSION=%%~A
+)
+
+set VERSION=%VERSION:"=%
+set VERSION=%VERSION: =%
+
+echo Version: %VERSION%
+echo.
 
 REM ========================================
 REM CLEAN BUILD
@@ -46,7 +58,7 @@ mkdir "%BUILD%"
 mkdir "%BUILD_CONFIG%"
 
 REM ========================================
-REM COPY PORTABLE CORE
+REM COPY NVDA CORE
 REM ========================================
 
 echo.
@@ -75,39 +87,49 @@ mkdir "%BUILD_CONFIG%\addons"
 xcopy "%SOURCE_ADDONS%" "%BUILD_CONFIG%\addons" /E /I /Y >nul
 
 REM ========================================
+REM COPY LOCAL ASSETS
+REM ========================================
+
+if exist "%LOCAL_ASSETS%\addons" (
+
+    echo.
+    echo Copying local addons...
+
+    xcopy "%LOCAL_ASSETS%\addons" "%BUILD_CONFIG%\addons" /E /I /Y >nul
+)
+
+REM ========================================
 REM CLEAN TEMP FILES
 REM ========================================
 
 echo.
-echo Cleaning logs and temp files...
+echo Cleaning temp files...
 
 del /S /Q "%BUILD%\*.log" >nul 2>&1
 del /S /Q "%BUILD%\*.tmp" >nul 2>&1
 del /S /Q "%BUILD%\*.bak" >nul 2>&1
+del /S /Q "%BUILD%\*.pickle" >nul 2>&1
 
 REM ========================================
-REM CREATE RELEASE
+REM RELEASE
 REM ========================================
-
-echo.
-echo Creating release directory...
 
 if not exist "%RELEASES%" mkdir "%RELEASES%"
 
 set RELEASE_NAME=IbrahimNVDA-%VERSION%
 set RELEASE_DIR=%RELEASES%\%RELEASE_NAME%
 
+echo.
+echo Creating release...
+
 if exist "%RELEASE_DIR%" rmdir /S /Q "%RELEASE_DIR%"
 
 mkdir "%RELEASE_DIR%"
 
-echo.
-echo Copying build to release...
-
 xcopy "%BUILD%" "%RELEASE_DIR%" /E /I /Y >nul
 
 REM ========================================
-REM CREATE ARCHIVE
+REM CREATE ZIP ARCHIVE
 REM ========================================
 
 echo.
@@ -115,7 +137,15 @@ echo Creating archive...
 
 set ZIP="%ProgramFiles%\7-Zip\7z.exe"
 
-%ZIP% a -t7z "%RELEASES%\%RELEASE_NAME%.7z" "%RELEASE_DIR%\*" >nul
+set ARCHIVE=%RELEASES%\%RELEASE_NAME%.zip
+
+if exist "%ARCHIVE%" del "%ARCHIVE%"
+
+%ZIP% a -tzip "%ARCHIVE%" "%RELEASE_DIR%\*" >nul
+
+REM ========================================
+REM BUILD INFO
+REM ========================================
 
 echo.
 echo ========================================
@@ -123,8 +153,8 @@ echo BUILD SUCCESSFUL
 echo ========================================
 echo.
 
-echo Release:
-echo %RELEASE_NAME%
+echo Version: %VERSION%
+echo Release: %RELEASE_NAME%
 
 echo.
 pause
