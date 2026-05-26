@@ -1,11 +1,20 @@
 ;The comment below contains SFX script commands
 
-Path=%temp%\IbrahimNVDA
-Setup=nvda.exe
-TempMode="Do you want to extract and run Ibrahim NVDA?","Confirmation"
+Path=.\IbrahimNVDA
+Setup="Run Ibrahim NVDA.bat"
 Overwrite=1
-Title=Ibrahim NVDA
+Title=Ibrahim NVDA Portable
 Text
 {
-Please wait while the files are being extracted.
+This package will extract Ibrahim NVDA Portable.
+
+After extraction, NVDA will start automatically.
+}
+License=License Information
+{
+This project is based on NVDA by NV Access.
+
+NVDA is distributed under the GNU General Public License version 2 (GPL v2).
+
+This distribution may include additional addons and custom configurations.
 }

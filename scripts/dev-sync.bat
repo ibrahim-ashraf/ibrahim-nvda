@@ -11,7 +11,7 @@ set ROOT=%~dp0..
 
 REM DEV
 set DEV=%ROOT%\dev
-set DEV_CONFIG=%DEV%\userConfig
+set DEV_CONFIG=%DEV%\Data\userConfig
 
 REM TARGETS
 set SOURCE_CONFIG=%ROOT%\source\config

@@ -23,7 +23,9 @@ set SOURCE_ADDONS=%ROOT%\source\addons
 set LOCAL_ASSETS=%ROOT%\local-assets
 
 set BUILD=%ROOT%\build
-set BUILD_CONFIG=%BUILD%\userConfig
+
+set BUILD_DATA=%BUILD%\Data
+set BUILD_CONFIG=%BUILD_DATA%\userConfig
 
 set RELEASES=%ROOT%\releases
 
@@ -55,6 +57,7 @@ echo.
 echo Creating build directories...
 
 mkdir "%BUILD%"
+mkdir "%BUILD_DATA%"
 mkdir "%BUILD_CONFIG%"
 
 REM ========================================
@@ -64,7 +67,16 @@ REM ========================================
 echo.
 echo Copying NVDA core...
 
-xcopy "%SOURCE_PORTABLE%" "%BUILD%" /E /I /Y >nul
+xcopy "%SOURCE_PORTABLE%" "%BUILD_DATA%" /E /I /Y >nul
+
+REM ========================================
+REM COPY LAUNCHER FILES
+REM ========================================
+
+echo.
+echo Copying launcher files...
+
+xcopy "%ROOT%\source\launcher" "%BUILD%" /E /I /Y >nul
 
 REM ========================================
 REM COPY CONFIG
@@ -105,10 +117,10 @@ REM ========================================
 echo.
 echo Cleaning temp files...
 
-del /S /Q "%BUILD%\*.log" >nul 2>&1
-del /S /Q "%BUILD%\*.tmp" >nul 2>&1
-del /S /Q "%BUILD%\*.bak" >nul 2>&1
-del /S /Q "%BUILD%\*.pickle" >nul 2>&1
+del /S /Q "%BUILD_DATA%\*.log" >nul 2>&1
+del /S /Q "%BUILD_DATA%\*.tmp" >nul 2>&1
+del /S /Q "%BUILD_DATA%\*.bak" >nul 2>&1
+del /S /Q "%BUILD_DATA%\*.pickle" >nul 2>&1
 
 REM ========================================
 REM RELEASE
